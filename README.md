@@ -1,6 +1,6 @@
 # Contrack Marketplace
 
-Marketplace riêng cho Copilot CLI. [Redmine Contrack](./redmine-plugin/README.md) cung cấp agent `redmine` và 5 skill. Không kèm server, cấu hình MCP hay API key.
+Marketplace riêng cho Copilot CLI và Codex. [Redmine Contrack](./redmine-plugin/README.md) cung cấp agent `redmine` và 5 skill. Không kèm server, cấu hình MCP hay API key.
 
 ## Cài đặt nhanh
 
@@ -29,4 +29,4 @@ Chỉ dùng repo **private** vì plugin có URL nội bộ. Lần đầu tạo r
 git push --atomic -u origin main v1.0.1
 ```
 
-Các lần sau, sửa plugin trong repo này. Tăng cùng phiên bản SemVer ở [plugin.json](./redmine-plugin/plugin.json) và [marketplace.json](./.github/plugin/marketplace.json): PATCH cho sửa lỗi, MINOR cho tính năng tương thích, MAJOR cho thay đổi không tương thích. Kiểm thử, commit, tạo tag `vX.Y.Z` và push cùng `main`. Marketplace theo nhánh mặc định, không đợi tag. Chỉ cấp quyền đọc cho thành viên cần sử dụng.
+Các lần sau, sửa plugin trong repo này. Tăng cùng phiên bản SemVer ở [plugin.json](./redmine-plugin/plugin.json), [marketplace.json](./.github/plugin/marketplace.json) và [marketplace.json ở root](./marketplace.json): PATCH cho sửa lỗi, MINOR cho tính năng tương thích, MAJOR cho thay đổi không tương thích. Hai manifest marketplace phải luôn giống nhau để Copilot CLI và Codex đọc cùng dữ liệu. Kiểm thử, commit, tạo tag `vX.Y.Z` và push cùng `main`. Marketplace theo nhánh mặc định, không đợi tag. Chỉ cấp quyền đọc cho thành viên cần sử dụng.
