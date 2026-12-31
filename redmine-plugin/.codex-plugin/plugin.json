@@ -1,5 +1,5 @@
 {
-  "name": "contrack",
+  "name": "redmine",
   "description": "Đọc, tìm, đối chiếu và phân tích ticket Redmine VN (ct_contrack) và JP (w-scms) qua MCP redmine-mcp.",
   "version": "1.1.0",
   "mcpServers": {
@@ -12,7 +12,7 @@
     }
   },
   "interface": {
-    "displayName": "Contrack",
+    "displayName": "Redmine",
     "shortDescription": "Đọc, tìm và phân tích ticket Redmine VN và JP.",
     "category": "Productivity",
     "brandColor": "#E53935",

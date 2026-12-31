@@ -1,4 +1,4 @@
-# Contrack
+# Redmine
 
 Plugin VS Code/Copilot và Codex để đọc, tìm, đối chiếu và phân tích ticket Redmine VN (ct_contrack) và JP (w-scms).
 
@@ -18,4 +18,4 @@ Plugin đã khai báo kết nối `redmine-mcp` từ xa. Không cần cài serve
 
 Xem [cài đặt nhanh và bật cập nhật tự động](../README.md).
 
-Gỡ: `copilot plugin uninstall contrack@contrack`.
+Gỡ: `copilot plugin uninstall redmine@contrack`.
