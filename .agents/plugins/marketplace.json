@@ -1,0 +1,20 @@
+{
+  "name": "contrack",
+  "interface": {
+    "displayName": "Contrack Plugins"
+  },
+  "plugins": [
+    {
+      "name": "redmine-contrack",
+      "source": {
+        "source": "local",
+        "path": "./redmine-plugin"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
