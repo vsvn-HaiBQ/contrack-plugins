@@ -3,9 +3,9 @@
   "owner": { "name": "vsvn-HaiBQ" },
   "plugins": [
     {
-      "name": "redmine-contrack",
+      "name": "contrack",
       "source": "./redmine-plugin",
-      "version": "1.0.2",
+      "version": "1.1.0",
       "description": "Đọc, tìm, đối chiếu và phân tích ticket Redmine VN và JP qua redmine-mcp."
     }
   ]

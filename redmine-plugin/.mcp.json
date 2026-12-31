@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "redmine-mcp": {
+      "type": "http",
+      "url": "http://10.166.136.7:8010/mcp",
+      "tools": ["*"],
+      "headers": {
+        "X-Redmine-VN-API-Key": "${REDMINE_VN_API_KEY:-}",
+        "X-Redmine-JP-API-Key": "${REDMINE_JP_API_KEY:-}"
+      }
+    }
+  }
+}

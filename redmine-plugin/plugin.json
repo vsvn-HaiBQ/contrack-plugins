@@ -1,7 +1,7 @@
 {
-  "name": "redmine-contrack",
+  "name": "contrack",
   "description": "Đọc, tìm, đối chiếu và phân tích ticket Redmine VN (ct_contrack) và JP (w-scms) qua MCP redmine-mcp.",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "keywords": ["redmine", "contrack"],
   "agents": "agents/",
   "skills": ["skills/"]

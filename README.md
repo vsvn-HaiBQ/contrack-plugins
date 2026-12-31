@@ -1,16 +1,16 @@
 # Contrack Marketplace
 
-Marketplace riêng cho Copilot CLI và Codex. [Redmine Contrack](./redmine-plugin/README.md) cung cấp agent `redmine` và 5 skill. Không kèm server, cấu hình MCP hay API key.
+Marketplace riêng cho VS Code/Copilot và Codex. [Contrack](./redmine-plugin/README.md) cung cấp agent `redmine`, 5 skill và cấu hình kết nối MCP từ xa. Không kèm server hay API key.
 
 ## Cài đặt nhanh
 
-Cần quyền đọc `vsvn-HaiBQ/contrack-plugins`, Git, Copilot CLI đã đăng nhập và `redmine-mcp` đã cấu hình. Nếu đang dùng bản local, gỡ bản đó bằng `copilot plugin uninstall redmine-contrack` để tránh trùng.
+Cần quyền đọc `vsvn-HaiBQ/contrack-plugins`, Git, Copilot CLI đã đăng nhập và mạng nội bộ/VPN. [Thiết lập API key cá nhân](./redmine-plugin/README.md#kết-nối-redmine). Nếu đã cài `redmine-contrack`, gỡ bản cũ trước khi cài `contrack`: hai tên là hai mã plugin khác nhau, không tự cập nhật từ bản cũ sang bản mới.
 
 Dán hai lệnh sau vào terminal một lần. Không cần clone repo hay tải file.
 
 ```powershell
 copilot plugin marketplace add vsvn-HaiBQ/contrack-plugins
-copilot plugin install redmine-contrack@contrack
+copilot plugin install contrack@contrack
 ```
 
 Mở phiên `copilot` mới, chọn agent `redmine` bằng `/agent` và thử: **Kiểm tra quyền truy cập Redmine VN**.
@@ -19,7 +19,7 @@ Mở phiên `copilot` mới, chọn agent `redmine` bằng `/agent` và thử: *
 
 Trong `~\.copilot\settings.json` (hoặc `settings.json` tại `COPILOT_HOME`), tìm `extraKnownMarketplaces` → `contrack`. Thêm dòng `"autoUpdate": true,` ngay trước `"source"`. Giữ nguyên các mục khác. Không cần sửa cấu hình MCP.
 
-Copilot CLI kiểm tra cập nhật khi mở phiên tương tác hoặc `-p` trong thư mục tin cậy, trừ khi bị tắt toàn cục hoặc bởi chính sách. Không áp dụng cho SDK/server. Cập nhật thủ công: `copilot plugin update redmine-contrack@contrack`.
+Copilot CLI kiểm tra cập nhật khi mở phiên tương tác hoặc `-p` trong thư mục tin cậy, trừ khi bị tắt toàn cục hoặc bởi chính sách. Không áp dụng cho SDK/server. Cập nhật thủ công: `copilot plugin update contrack@contrack`.
 
 ## Phát hành
 

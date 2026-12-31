@@ -5,7 +5,7 @@
   },
   "plugins": [
     {
-      "name": "redmine-contrack",
+      "name": "contrack",
       "source": {
         "source": "local",
         "path": "./redmine-plugin"
